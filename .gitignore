@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+*.pyo
+.env
+*.pdf
+*.docx
+CV_*.docx
+SuperAutoPets/
+gui_error.log
